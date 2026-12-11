@@ -25,7 +25,7 @@ local ALLOWED = {
 	[10958561938] = true, -- Juanvelriver
 	[7536730155]  = true, -- Juanvelriver
 	[1047209665]  = true, -- Juanvelriver
-	[11533147600] = true, --JOSEALT 
+	[12170590609] = true, --dodegue alt
 
 	[11362947592] = true, --test 
 
